@@ -5,21 +5,21 @@
 class Tightcode < Formula
   desc "AI code review on every git push"
   homepage "https://tightcode.dev"
-  version "0.3.64"
+  version "0.3.65"
   license :cannot_represent
 
   if Hardware::CPU.arm?
-    url "https://github.com/tightcode-dev/homebrew-tap/releases/download/v0.3.64/tightcode-0.3.64-darwin-arm64.tar.gz"
-    sha256 "5565ebbe36fe1f99d660e70a0377148f2d5fe380e21f46bac817b1c3641a2b83"
+    url "https://github.com/tightcode-dev/homebrew-tap/releases/download/v0.3.65/tightcode-0.3.65-darwin-arm64.tar.gz"
+    sha256 "84be2cb7d65c13411920e106a80bf3e30a6475c9bc60d9416f58a50575165cec"
   else
-    url "https://github.com/tightcode-dev/homebrew-tap/releases/download/v0.3.64/tightcode-0.3.64-darwin-x64.tar.gz"
-    sha256 "e57e28ee5008b41d6dea11299475ac94eeb65bf7fe5221109f70bf57fd54cd68"
+    url "https://github.com/tightcode-dev/homebrew-tap/releases/download/v0.3.65/tightcode-0.3.65-darwin-x64.tar.gz"
+    sha256 "f671aa8be490d292c716fb2b696cff3706f4579df82f46fe19fefcb4154a181b"
   end
 
   bottle do
-    root_url "https://github.com/tightcode-dev/homebrew-tap/releases/download/v0.3.64"
-    sha256 cellar: :any_skip_relocation, arm64_big_sur: "b9d855f1b72273f32f397834405fc8bb3cde2a2638e4b234b433410e077a5df3"
-    sha256 cellar: :any_skip_relocation, big_sur: "0e7a69aee4539056b68d3b64d142d747269ab14df6780346a599685eefaa10d1"
+    root_url "https://github.com/tightcode-dev/homebrew-tap/releases/download/v0.3.65"
+    sha256 cellar: :any_skip_relocation, arm64_big_sur: "c4ba2ad45c08746c500e0614ff004b2c24d80458129ac96d9887307b1f543edf"
+    sha256 cellar: :any_skip_relocation, big_sur: "e4db76eef645b94dc048c711aa3fddb255df755320540e8489f708bfd42a3ac1"
   end
 
   depends_on :macos
